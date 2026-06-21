@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #061018;
+  --color-navy-900: #0b1f33;
+  --color-navy-800: #12304d;
+  --color-navy-700: #1a4268;
+  --color-energy-500: #1faa59;
+  --color-energy-400: #2ec974;
+  --color-energy-300: #5dd996;
+  --color-gold-500: #c9a227;
+  --color-gold-400: #dbb84a;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-navy-950 text-slate-100 font-sans;
+  }
+
+  ::selection {
+    @apply bg-energy-500/30 text-white;
+  }
+}
+
+@layer utilities {
+  .section-container {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-energy-300 via-energy-400 to-gold-400 bg-clip-text text-transparent;
+  }
+
+  .card-surface {
+    @apply rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm;
+  }
+}
